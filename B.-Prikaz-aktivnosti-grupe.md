@@ -22,7 +22,7 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 * Upravljanje projektom
-* Opis projektnog zadatka
+* Opis projektnog zadatka - 4 sata
 * Funkcionalni zahtjevi
 * Opis pojedinih obrazaca
 * Dijagram obrazaca
