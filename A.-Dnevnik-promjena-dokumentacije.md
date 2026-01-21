@@ -21,8 +21,9 @@
 | 1.5 | Dodani dijagrami stanja i aktivnosti | Bruno Pećnik | 16.01.2026. |
 | 1.6 | Prošireno ispitivanje programskog rješenja, specifikacija zahtjeva | Hana Dolovčak | 21.01.2026. |
 | 1.7 | Ažurirana arhitektura i dizajn sustava - dijagrami | Bruno Pećnik | 21.01.2026. |
-| 2.0 | Konačna verzija dokumentacije | Bruno Pećnik | 21.01.2026. |
-
+| 1.8 | Dodane upute za puštanje u pogon, zaključak i budući rad | | 22.01.2026. |
+| 1.9 | Ažuriran dnevnik promjena dokumentacije, prikaz aktivnosti grupe | | 22.01.2026. |
+| 2.0 | Konačna verzija dokumentacije | | 22.01.2026. |
 
 ---
 
