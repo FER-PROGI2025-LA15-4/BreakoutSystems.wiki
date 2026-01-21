@@ -21,17 +21,10 @@
 | 1.5 | Dodani dijagrami stanja i aktivnosti | Bruno Pećnik | 16.01.2026. |
 | 1.6 | Prošireno ispitivanje programskog rješenja, specifikacija zahtjeva | Hana Dolovčak | 21.01.2026. |
 | 1.7 | Ažurirana arhitektura i dizajn sustava - dijagrami | Bruno Pećnik | 21.01.2026. |
-| 1.8 | Dodane upute za puštanje u pogon, zaključak i budući rad | | 22.01.2026. |
-| 1.9 | Ažuriran dnevnik promjena dokumentacije, prikaz aktivnosti grupe | | 22.01.2026. |
+| 1.8 | Dodane upute za puštanje u pogon, zaključak i budući rad | Antonio Mamić, Hana Dolovčak | 22.01.2026. |
+| 1.9 | Ažuriran dnevnik promjena dokumentacije, prikaz aktivnosti grupe |Bruno Pećnik, Hana Dolovčak | 22.01.2026. |
 | 2.0 | Konačna verzija dokumentacije | | 22.01.2026. |
 
 ---
 
 
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
