@@ -18,15 +18,14 @@ _**Kontinuirano osvježavanje**_
 * **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, B. Pećnik, L. Stipetić, F. Šušak
 * **Teme sastanka:**
   * pregled napisanog opisa projektnog zadatka i analize zahtjeva
-  * definiranje obrazaca uporabe i dionika sustava
+  * dogovor oko obrazaca uporabe i dionika sustava
   * dogovor oko dizajna baze podataka
 
 ### 3. sastanak
 * **Datum:** 8. studenoga 2025.
 * **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, B. Pećnik, L. Stipetić
 * **Teme sastanka:**
-  * podjela obrazaca uporabe među članovima
-  * rasprava o arhitekturi sustava i dijagramu razreda
+  * rasprava o arhitekturi sustava i dijagramima
   * dogovor oko ER dijagrama i relacijske sheme
 
 ### 4. sastanak
@@ -39,19 +38,19 @@ _**Kontinuirano osvježavanje**_
 
 ### 5. sastanak
 * **Datum:** 10. siječnja 2026.
-* **Prisustvovali:** H. Dolovčak, A. Mamić, B. Pećnik, L. Stipetić, F. Šušak
+* **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, B. Pećnik, L. Stipetić, F. Šušak
 * **Teme sastanka:**
   * planiranje implementacije za drugu fazu
   * podjela zadataka za backend i frontend
-  * dogovor oko deployanja aplikacije na Render
+  * dogovor oko deployanja aplikacije 
 
 ### 6. sastanak
 * **Datum:** 16. siječnja 2026.
-* **Prisustvovali:** H. Dolovčak, A. Mamić, B. Pećnik, L. Stipetić, F. Šušak
+* **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, L. Stipetić, F. Šušak
 * **Teme sastanka:**
   * pregled implementiranog koda i testiranje funkcionalnosti
   * pisanje dokumentacije za ispitivanje programskog rješenja
-  * izrada dijagrama komponenata i razmještaja
+  * dogovor o izradi dijagrama komponenata i razmještaja
 
 ### 7. sastanak
 * **Datum:** 21. siječnja 2026.
