@@ -45,7 +45,7 @@ _**Kontinuirano osvježavanje**_
   * dogovor oko deployanja aplikacije 
 
 ### 6. sastanak
-* **Datum:** 16. siječnja 2026.
+* **Datum:** 15. siječnja 2026.
 * **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, L. Stipetić, F. Šušak
 * **Teme sastanka:**
   * pregled implementiranog koda i testiranje funkcionalnosti
