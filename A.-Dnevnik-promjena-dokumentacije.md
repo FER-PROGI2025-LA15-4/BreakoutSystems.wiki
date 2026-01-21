@@ -25,6 +25,5 @@
 | 1.9 | Ažuriran dnevnik promjena dokumentacije, prikaz aktivnosti grupe |Bruno Pećnik, Hana Dolovčak | 22.01.2026. |
 | 2.0 | Konačna verzija dokumentacije | | 22.01.2026. |
 
----
 
 
