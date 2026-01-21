@@ -1,9 +1,5 @@
 # Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
-# Dnevnik sastajanja
-
-## Kontinuirano osvježavanje
 
 ### 1. sastanak
 * **Datum:** 16. listopada 2025.
