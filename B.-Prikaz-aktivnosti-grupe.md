@@ -37,7 +37,7 @@ _**Kontinuirano osvježavanje**_
   * provjera konzistentnosti obrazaca uporabe
 
 ### 5. sastanak
-* **Datum:** 10. siječnja 2026.
+* **Datum:** 17. prosinca 2025.
 * **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, B. Pećnik, L. Stipetić, F. Šušak
 * **Teme sastanka:**
   * planiranje implementacije za drugu fazu
