@@ -57,10 +57,9 @@
   * priprema uputa za puštanje u pogon i zaključka
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+##Gantt prikaz 
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/19160b3d-052b-4476-abb2-e707cafc4723" />
+
 
 # Tablica aktivnosti
 
