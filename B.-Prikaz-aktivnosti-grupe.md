@@ -72,48 +72,64 @@ Slika 1: Gantt prikaz plana rada
 | **DOKUMENTACIJA** | | |
 | Upravljanje projektom | Antonio Mamić | 5 |
 | Opis projektnog zadatka | Hana Dolovčak | 4 |
-| Funkcionalni zahtjevi | Antonio Mamić | 3 |
-| Opis obrazaca uporabe | Hana Dolovčak | 12 |
-| Dijagram obrazaca uporabe | Hana Dolovčak | 3 |
-| Sekvencijski dijagrami | Bruno Pećnik | 4 |
+| Funkcionalni zahtjevi | Antonio Mamić | 2 |
+| Opis obrazaca uporabe | Hana Dolovčak | 26 |
+| Dijagram obrazaca uporabe | Hana Dolovčak | 4 |
+| Sekvencijski dijagrami | Bruno Pećnik | 9 |
 | Opis ostalih zahtjeva | Antonio Mamić | 3 |
-| Arhitektura sustava | Hana Dolovčak | 6 |
+| Arhitektura sustava | Hana Dolovčak | 8 |
 | Dizajn sustava | Antonio Mamić | 3 |
-| Baza podataka (ER dijagram, relacijska shema) | Antonio Mamić | 5 |
-| Baza podataka - testna baza | Hana Dolovčak | 5 |
-| Baza podataka - testna baza | Bruno Pećnik | 5 |
+| Baza podataka (ER dijagram, relacijska shema) | Antonio Mamić | 1 |
+| Baza podataka - testna baza | Hana Dolovčak | 3 |
+| Baza podataka - testna baza | Bruno Pećnik | 3 |
 | Dijagram razreda | Lucija Stipetić | 4 |
+| Dijagram stanja | Hana Dolovčak | 1 |
 | Dijagram stanja | Bruno Pećnik | 3 |
-| Dijagram aktivnosti | Bruno Pećnik | 3 |
-| Dijagram komponenti | Bruno Pećnik | 2 |
-| Dijagram razmještaja | Bruno Pećnik | 2 |
+| Dijagram aktivnosti | Hana Dolovčak | 1 |
+| Dijagram aktivnosti | Bruno Pećnik | 4 |
+| Dijagram komponenti | Hana Dolovčak | 5 |
+| Dijagram komponenti | Bruno Pećnik | 5 |
+| Dijagram razmještaja | Hana Dolovčak | 1 |
+| Dijagram razmještaja | Bruno Pećnik | 3 |
 | Korištene tehnologije i alati | Hana Dolovčak | 2 |
-| Ispitivanje programskog rješenja | Hana Dolovčak | 6 |
-| Upute za puštanje u pogon | Hana Dolovčak | 2 |
+| Ispitivanje programskog rješenja | Hana Dolovčak | 8 |
+| Upute za puštanje u pogon | Antonio Mamić | 2 |
 | Dnevnik sastajanja | Hana Dolovčak | 1 |
-| Zaključak i budući rad | Hana Dolovčak | 1 |
+| Zaključak i budući rad | Hana Dolovčak | 2 |
 | Popis literature | Hana Dolovčak | 1 |
+| Izrada PDF dokumenta | Hana Dolovčak | 25 |
 | | | |
 | **BACKEND** | | |
 | Postavljanje Flask projekta | Filip Šušak | 3 |
-| Izrada modela i baze podataka | Antonio Mamić | 8 |
-| Izrada modela i baze podataka | Antonio Mamić | 8 |
+| Izrada modela i baze podataka | Antonio Mamić | 3 |
 | Spajanje s bazom podataka (PostgreSQL) | Filip Šušak | 3 |
 | API endpointi - autentifikacija (OAuth) | Filip Šušak | 6 |
-| API endpointi - nesto nesto| Antonio Mamić | 5 |
+| API endpointi - nesto nesto| Filip Šušak | 5 |
 | API endpointi - rezervacije | Filip Šušak | 4 |
 | API endpointi - nesto nesto| Lucija Stipetić | 5 |
-| API endpointi - timovi i ELO ranking | Antonio Mamić | 5 |
+| API endpointi - timovi i ELO ranking | Lucija Stipetić | 5 |
 | | | |
 | **FRONTEND** | | |
-| Izrada početne stranice | Aurora Necko | 4 |
-| Izrada stranice za prijavu/registraciju | Aurora Necko | 4 |
-| Izrada stranice za pregled escape roomova | Aurora Necko | 5 |
-| Izrada stranice za rezervacije | Aurora Necko | 5 |
-| Izrada korisničkog profila | Aurora Necko | 3 |
-| Izrada admin panela | Antonio Mamić | 4 |
-| Integracija s backend API-jem | Lucija Stipetić | 6 |
-| Integracija s backend API-jem | Filip Šušak | 6 |
+| Izrada početne stranice | Aurora Necko | 9 |
+| Izrada početne stranice | Antonio Mamić | 9 |
+| Izrada početne stranice | Bruno Pećnik | 9 |
+| Izrada stranice za prijavu/registraciju | Aurora Necko | 18 |
+| Izrada stranice za prijavu/registraciju | Antonio Mamić | 23 |
+| Izrada stranice za pregled escape roomova | Aurora Necko | 13 |
+| Izrada stranice za pregled escape roomova | Antonio Mamić | 15 |
+| Izrada stranice za pregled escape roomova | Bruno Pećnik | 15 |
+| Izrada leaderboard stranice | Bruno Pećnik | 4 |
+| Izrada leaderboard stranice | Antonio Mamić | 1 |
+| Izrada leaderboard stranice | Aurora Necko | 1 |
+| Izrada stranice za rezervacije | Aurora Necko | 20 |
+| Izrada stranice za rezervacije | Antonio Mamić | 20 |
+| Izrada korisničkog profila | Aurora Necko | 31 |
+| Izrada korisničkog profila | Antonio Mamić | 35 |
+| Izrada admin panela | Aurora Necko | 4 |
+| Izrada admin panela | Antonio Mamić | 6 |
+| | | |
+| **DIZAJN** | | |
+| Vizualni identitet platforme| Aurora Necko | 15 |
 | | | |
 | **OSTALO** | | |
 | Deployment | Antonio Mamić | 3 |
@@ -123,14 +139,14 @@ Slika 1: Gantt prikaz plana rada
 
 ## Sažetak sati po osobama
 
-| Član tima | Dokumentacija | Backend | Frontend | Ostalo | **Ukupno** |
-|-----------|---------------|---------|----------|--------|------------|
-| **Hana Dolovčak** | 36 | 0 | 0 | 4 | **40** |
-| **Antonio Mamić** | 22 | 24 | 0 | 4 | **50** |
-| **Bruno Pećnik** | 22 | 0 | 0 | 1 | **23** |
-| **Lucija Stipetić** | 4 | 0 | 21 | 1 | **26** |
-| **Aurora Necko** | 3 | 0 | 12 | 1 | **16** |
-| **Filip Šušak** | 0 | 24 | 6 | 4 | **34** |
+| Član tima | Dokumentacija | Backend | Frontend | Dizajn | Ostalo | **Ukupno** |
+|-----------|---------------|---------|----------|--------|--------|------------|
+| **Hana Dolovčak** | 92 | 0 | 0 | 0 | 4 | **96** |
+| **Antonio Mamić** | 16 | 3 | 109 | 0 | 7 | **135** |
+| **Aurora Necko** | 0 | 0 | 96 | 15 | 4 | **115** |
+| **Bruno Pećnik** | 27 | 0 | 28 | 0 | 4 | **59** |
+| **Lucija Stipetić** | 4 | 0 | 21 | 0 | 1 | **26** |
+| **Filip Šušak** | 0 | 24 | 6 | 0 | 4 | **34** |
 
 ---
 
