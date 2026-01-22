@@ -67,7 +67,7 @@ Slika 1: Gantt prikaz plana rada
 
 ## Pregled aktivnosti po komponentama
 
-| Aktivnost | Autor | Sati |
+| Aktivnost | Autor(i) | Sati |
 |-----------|-------|------|
 | **DOKUMENTACIJA** | | |
 | Upravljanje projektom | Antonio Mamić | 5 |
@@ -80,17 +80,12 @@ Slika 1: Gantt prikaz plana rada
 | Arhitektura sustava | Hana Dolovčak | 8 |
 | Dizajn sustava | Antonio Mamić | 3 |
 | Baza podataka (ER dijagram, relacijska shema) | Antonio Mamić | 1 |
-| Baza podataka - testna baza | Hana Dolovčak | 3 |
-| Baza podataka - testna baza | Bruno Pećnik | 3 |
+| Baza podataka - testna baza | Hana Dolovčak, Bruno Pećnik | 3, 3 |
 | Dijagram razreda | Lucija Stipetić | 5 |
-| Dijagram stanja | Hana Dolovčak | 1 |
-| Dijagram stanja | Bruno Pećnik | 3 |
-| Dijagram aktivnosti | Hana Dolovčak | 1 |
-| Dijagram aktivnosti | Bruno Pećnik | 4 |
-| Dijagram komponenti | Hana Dolovčak | 5 |
-| Dijagram komponenti | Bruno Pećnik | 5 |
-| Dijagram razmještaja | Hana Dolovčak | 1 |
-| Dijagram razmještaja | Bruno Pećnik | 3 |
+| Dijagram stanja | Hana Dolovčak, Bruno Pećnik | 1, 3 |
+| Dijagram aktivnosti | Hana Dolovčak, Bruno Pećnik | 1, 4 |
+| Dijagram komponenti | Hana Dolovčak, Bruno Pećnik | 5, 5 |
+| Dijagram razmještaja | Hana Dolovčak, Bruno Pećnik | 1, 3 |
 | Korištene tehnologije i alati | Hana Dolovčak | 2 |
 | Ispitivanje programskog rješenja | Hana Dolovčak | 8 |
 | Upute za puštanje u pogon | Antonio Mamić | 2 |
@@ -102,43 +97,29 @@ Slika 1: Gantt prikaz plana rada
 | **BACKEND** | | |
 | Postavljanje Flask projekta | Filip Šušak | 4 |
 | Izrada modela i baze podataka | Antonio Mamić | 3 |
-| Spajanje s bazom podataka (PostgreSQL) | Filip Šušak | 3 |
-| Spajanje s bazom podataka (PostgreSQL) | Lucija Stipetić | 2 |
-| Autentifikacija (OAuth) | Filip Šušak | 20 |
-| Autentifikacija (OAuth) | Lucija Stipetić | 11 |
+| Spajanje s bazom podataka (PostgreSQL) | Lucija Stipetić, Filip Šušak | 2, 3 |
+| Autentifikacija (OAuth) | Lucija Stipetić, Filip Šušak | 11, 20 |
 | Slanje e-mailova (Gmail) | Lucija Stipetić | 7 |
-| Plaćanje (Stripe) | Filip Šušak | 10 |
-| Plaćanje (Stripe) | Lucija Stipetić | 8 |
-| API endpointi | Filip Šušak | 17 |
-| API endpointi | Lucija Stipetić | 34 |
+| Plaćanje (Stripe) | Lucija Stipetić, Filip Šušak | 8, 10 |
+| API endpointi | Lucija Stipetić, Filip Šušak | 34, 17 |
 | ELO ranking | Lucija Stipetić | 5 |
 | Organizacija koda | Lucija Stipetić | 4 |
 | | | |
 | **FRONTEND** | | |
-| Izrada početne stranice | Aurora Necko | 9 |
-| Izrada početne stranice | Antonio Mamić | 9 |
-| Izrada početne stranice | Bruno Pećnik | 9 |
-| Izrada stranice za prijavu/registraciju | Aurora Necko | 18 |
-| Izrada stranice za prijavu/registraciju | Antonio Mamić | 23 |
-| Izrada stranice za pregled escape roomova | Aurora Necko | 13 |
-| Izrada stranice za pregled escape roomova | Antonio Mamić | 15 |
-| Izrada stranice za pregled escape roomova | Bruno Pećnik | 15 |
-| Izrada leaderboard stranice | Bruno Pećnik | 4 |
-| Izrada leaderboard stranice | Antonio Mamić | 1 |
-| Izrada leaderboard stranice | Aurora Necko | 1 |
-| Izrada stranice za rezervacije | Aurora Necko | 20 |
-| Izrada stranice za rezervacije | Antonio Mamić | 20 |
-| Izrada korisničkog profila | Aurora Necko | 25 |
-| Izrada korisničkog profila | Antonio Mamić | 35 |
-| Izrada admin panela | Aurora Necko | 4 |
-| Izrada admin panela | Antonio Mamić | 6 |
+| Izrada početne stranice | Antonio Mamić, Aurora Necko, Bruno Pećnik | 9, 9, 9 |
+| Izrada stranice za prijavu/registraciju | Antonio Mamić, Aurora Necko | 23, 18 |
+| Izrada stranice za pregled escape roomova | Antonio Mamić, Aurora Necko, Bruno Pećnik | 15, 13, 15 |
+| Izrada leaderboard stranice | Antonio Mamić, Aurora Necko, Bruno Pećnik | 1, 1, 4 |
+| Izrada stranice za rezervacije | Antonio Mamić, Aurora Necko | 20, 20 |
+| Izrada korisničkog profila | Antonio Mamić, Aurora Necko | 35, 25 |
+| Izrada admin panela | Antonio Mamić, Aurora Necko | 6, 4 |
 | | | |
 | **DIZAJN** | | |
 | Vizualni identitet platforme| Aurora Necko | 21 |
 | | | |
 | **OSTALO** | | |
 | Deployment | Antonio Mamić | 3 |
-| Izrada prezentacije | Hana Dolovčak, Antonio Mamić, Filip Šušak, Lucija Stipetić, Aurora Necko, Bruno Pećnik | 4 |
+| Izrada prezentacije | Hana Dolovčak, Antonio Mamić, Filip Šušak, Lucija Stipetić, Aurora Necko, Bruno Pećnik | 2 |
 
 ---
 
