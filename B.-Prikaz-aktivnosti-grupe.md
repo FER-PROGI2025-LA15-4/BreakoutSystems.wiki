@@ -93,6 +93,7 @@ Slika 1: Gantt prikaz plana rada
 | Dnevnik sastajanja | Hana Dolovčak | 1 |
 | Zaključak i budući rad | Hana Dolovčak | 1 |
 | Popis literature | Hana Dolovčak | 1 |
+| | | |
 | **BACKEND** | | |
 | Postavljanje Flask projekta | Filip Šušak | 3 |
 | Izrada modela i baze podataka | Antonio Mamić | 8 |
@@ -103,6 +104,7 @@ Slika 1: Gantt prikaz plana rada
 | API endpointi - rezervacije | Filip Šušak | 4 |
 | API endpointi - nesto nesto| Lucija Stipetić | 5 |
 | API endpointi - timovi i ELO ranking | Antonio Mamić | 5 |
+| | | |
 | **FRONTEND** | | |
 | Izrada početne stranice | Aurora Necko | 4 |
 | Izrada stranice za prijavu/registraciju | Aurora Necko | 4 |
@@ -112,7 +114,7 @@ Slika 1: Gantt prikaz plana rada
 | Izrada admin panela | Antonio Mamić | 4 |
 | Integracija s backend API-jem | Lucija Stipetić | 6 |
 | Integracija s backend API-jem | Filip Šušak | 6 |
-
+| | | |
 | **OSTALO** | | |
 | Deployment | Antonio Mamić | 3 |
 | Izrada prezentacije | Hana Dolovčak, Antonio Mamić, Filip Šušak, Lucija Stipetić, Aurora Necko, Bruno Pećnik | 4 |
