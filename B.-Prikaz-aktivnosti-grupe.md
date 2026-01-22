@@ -167,7 +167,8 @@ Tim je naučio važnost definiranja API ugovora (contract-first pristup) na poč
 
 **Izazov:** Lokalno funkcionalna aplikacija imala je problema na Renderu - razlike u environment varijablama, povezivanje s PostgreSQL bazom i HTTPS konfiguracija.
 
-**Rješenje:** Kreiranje zasebnih konfiguracijskih datoteka za development i production okruženje, korištenje environment varijabli za osjetljive podatke.     
+**Rješenje:** Kreiranje zasebnih konfiguracijskih datoteka za development i production okruženje, korištenje environment varijabli za osjetljive podatke.
+     
 Lekcija: testirati deployment što ranije u projektu, ne čekati zadnji tjedan.
 
 
@@ -175,7 +176,9 @@ Lekcija: testirati deployment što ranije u projektu, ne čekati zadnji tjedan.
 
 **Izazov:** S obzirom na to da su članovi tima imali različite rasporede i obveze, ponekad je dolazilo do preklapanja rada na istim datotekama ili čekanja na tuđi dio koda.
 
-**Rješenje:** Redoviti kratki sastanci, korištenje GitHub Issues za praćenje zadataka i jasna podjela odgovornosti po komponentama sustava. Tim je naučio važnost komunikacije i ranog javljanja ako nešto kasni.  
+**Rješenje:** Redoviti kratki sastanci, korištenje GitHub Issues za praćenje zadataka i jasna podjela odgovornosti po komponentama sustava. 
+
+Tim je naučio važnost komunikacije i ranog javljanja ako nešto kasni.  
 
 
 
@@ -184,5 +187,6 @@ Lekcija: testirati deployment što ranije u projektu, ne čekati zadnji tjedan.
 **Izazov:** Pisanje smislenih testova za aplikaciju koju nismo prije testirali na taj način - nejasnoće oko toga što testirati i kako strukturirati testove.
 
 **Rješenje:** Proučavanje pytest i Selenium dokumentacije, fokusiranje na kritične funkcionalnosti (autentifikacija, rezervacije, CRUD operacije).   
+
 Naučeno: testove je lakše pisati ako se pišu paralelno s kodom, ne naknadno.
   
