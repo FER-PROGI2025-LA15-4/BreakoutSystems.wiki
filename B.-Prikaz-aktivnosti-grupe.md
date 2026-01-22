@@ -61,7 +61,6 @@
 <img width="800"  alt="image" src="https://github.com/user-attachments/assets/53a879f4-9a2b-4143-b540-99a06c22d8a3" />  
 
 
-<\br>
 Slika 1: Gantt prikaz plana rada
 
 # Tablica aktivnosti
