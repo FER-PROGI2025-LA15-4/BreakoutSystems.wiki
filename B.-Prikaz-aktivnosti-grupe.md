@@ -58,8 +58,7 @@
 
 # Plan rada
 ##Gantt prikaz 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/19160b3d-052b-4476-abb2-e707cafc4723" />
-
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/bc27c4bd-4c78-4570-b904-b404187192a7" />
 
 # Tablica aktivnosti
 
