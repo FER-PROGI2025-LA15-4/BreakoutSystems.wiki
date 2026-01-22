@@ -57,7 +57,7 @@
   * priprema uputa za puštanje u pogon i zaključka
 
 # Plan rada
-##Gantt prikaz 
+## Gantt prikaz 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/bc27c4bd-4c78-4570-b904-b404187192a7" />
 
 # Tablica aktivnosti
