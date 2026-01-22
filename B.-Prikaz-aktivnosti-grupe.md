@@ -67,8 +67,8 @@ Slika 1: Gantt prikaz plana rada
 
 ## Pregled aktivnosti po komponentama
 
-| Aktivnost | Autor(i) | Sati |
-|-----------|----------|------|
+| Aktivnost | Autor | Sati |
+|-----------|-------|------|
 | **DOKUMENTACIJA** | | |
 | Upravljanje projektom | Antonio Mamić | 5 |
 | Opis projektnog zadatka | Hana Dolovčak | 4 |
