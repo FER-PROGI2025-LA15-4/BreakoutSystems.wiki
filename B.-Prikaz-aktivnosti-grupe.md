@@ -142,10 +142,47 @@ projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. D
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## 1. OAuth autentifikacija
+
+**Izazov:** Implementacija OAuth 2.0 autentifikacije pokazala se kompleksnijom od očekivanog - problemi s redirect URI-jima i upravljanjem tokenima između frontenda i backenda.
+
+**Rješenje:** Detaljno proučavanje OAuth dokumentacije, korištenje Flask-Dance biblioteke za pojednostavljenje procesa te postavljanje ispravnih CORS headera.   
+
+Naučena lekcija: uvijek prvo napraviti proof-of-concept za autentifikaciju prije integracije u glavni projekt.
 
 
+
+## 2. Sinkronizacija frontenda i backenda
+
+**Izazov:** Paralelni razvoj frontenda (React) i backenda (Flask) dovodio je do situacija gdje frontend tim čeka API endpointe ili se API mijenja nakon što je frontend već implementiran.
+
+**Rješenje:** Uvođenje API dokumentacije putem Postman kolekcija i dogovor o strukturi endpointa prije početka implementacije.   
+
+Tim je naučio važnost definiranja API ugovora (contract-first pristup) na početku sprinta.
+
+
+## 3. Deployment i konfiguracija produkcijskog okruženja
+
+**Izazov:** Lokalno funkcionalna aplikacija imala je problema na Renderu - razlike u environment varijablama, povezivanje s PostgreSQL bazom i HTTPS konfiguracija.
+
+**Rješenje:** Kreiranje zasebnih konfiguracijskih datoteka za development i production okruženje, korištenje environment varijabli za osjetljive podatke.     
+Lekcija: testirati deployment što ranije u projektu, ne čekati zadnji tjedan.
+
+
+## 4. Koordinacija tima i podjela zadataka
+
+**Izazov:** S obzirom na to da su članovi tima imali različite rasporede i obveze, ponekad je dolazilo do preklapanja rada na istim datotekama ili čekanja na tuđi dio koda.
+
+**Rješenje:** Redoviti kratki sastanci, korištenje GitHub Issues za praćenje zadataka i jasna podjela odgovornosti po komponentama sustava. Tim je naučio važnost komunikacije i ranog javljanja ako nešto kasni.  
+
+
+
+## 5. Testiranje i pisanje dokumentacije za ispitivanje
+
+**Izazov:** Pisanje smislenih testova za aplikaciju koju nismo prije testirali na taj način - nejasnoće oko toga što testirati i kako strukturirati testove.
+
+**Rješenje:** Proučavanje pytest i Selenium dokumentacije, fokusiranje na kritične funkcionalnosti (autentifikacija, rezervacije, CRUD operacije).   
+Naučeno: testove je lakše pisati ako se pišu paralelno s kodom, ne naknadno.
+  
