@@ -82,7 +82,7 @@ Slika 1: Gantt prikaz plana rada
 | Baza podataka (ER dijagram, relacijska shema) | Antonio Mamić | 1 |
 | Baza podataka - testna baza | Hana Dolovčak | 3 |
 | Baza podataka - testna baza | Bruno Pećnik | 3 |
-| Dijagram razreda | Lucija Stipetić | 4 |
+| Dijagram razreda | Lucija Stipetić | 5 |
 | Dijagram stanja | Hana Dolovčak | 1 |
 | Dijagram stanja | Bruno Pećnik | 3 |
 | Dijagram aktivnosti | Hana Dolovčak | 1 |
@@ -100,14 +100,19 @@ Slika 1: Gantt prikaz plana rada
 | Izrada PDF dokumenta | Hana Dolovčak | 25 |
 | | | |
 | **BACKEND** | | |
-| Postavljanje Flask projekta | Filip Šušak | 3 |
+| Postavljanje Flask projekta | Filip Šušak | 4 |
 | Izrada modela i baze podataka | Antonio Mamić | 3 |
 | Spajanje s bazom podataka (PostgreSQL) | Filip Šušak | 3 |
-| API endpointi - autentifikacija (OAuth) | Filip Šušak | 6 |
-| API endpointi - nesto nesto| Filip Šušak | 5 |
-| API endpointi - rezervacije | Filip Šušak | 4 |
-| API endpointi - nesto nesto| Lucija Stipetić | 5 |
-| API endpointi - timovi i ELO ranking | Lucija Stipetić | 5 |
+| Spajanje s bazom podataka (PostgreSQL) | Lucija Stipetić | 2 |
+| Autentifikacija (OAuth) | Filip Šušak | 20 |
+| Autentifikacija (OAuth) | Lucija Stipetić | 11 |
+| Slanje e-mailova (Gmail) | Lucija Stipetić | 7 |
+| Plaćanje (Stripe) | Filip Šušak | 10 |
+| Plaćanje (Stripe) | Lucija Stipetić | 8 |
+| API endpointi | Filip Šušak | 17 |
+| API endpointi | Lucija Stipetić | 34 |
+| ELO ranking | Lucija Stipetić | 5 |
+| Organizacija koda | Lucija Stipetić | 4 |
 | | | |
 | **FRONTEND** | | |
 | Izrada početne stranice | Aurora Necko | 9 |
@@ -123,13 +128,13 @@ Slika 1: Gantt prikaz plana rada
 | Izrada leaderboard stranice | Aurora Necko | 1 |
 | Izrada stranice za rezervacije | Aurora Necko | 20 |
 | Izrada stranice za rezervacije | Antonio Mamić | 20 |
-| Izrada korisničkog profila | Aurora Necko | 31 |
+| Izrada korisničkog profila | Aurora Necko | 25 |
 | Izrada korisničkog profila | Antonio Mamić | 35 |
 | Izrada admin panela | Aurora Necko | 4 |
 | Izrada admin panela | Antonio Mamić | 6 |
 | | | |
 | **DIZAJN** | | |
-| Vizualni identitet platforme| Aurora Necko | 15 |
+| Vizualni identitet platforme| Aurora Necko | 21 |
 | | | |
 | **OSTALO** | | |
 | Deployment | Antonio Mamić | 3 |
@@ -141,12 +146,12 @@ Slika 1: Gantt prikaz plana rada
 
 | Član tima | Dokumentacija | Backend | Frontend | Dizajn | Ostalo | **Ukupno** |
 |-----------|---------------|---------|----------|--------|--------|------------|
-| **Hana Dolovčak** | 92 | 0 | 0 | 0 | 4 | **96** |
-| **Antonio Mamić** | 16 | 3 | 109 | 0 | 7 | **135** |
-| **Aurora Necko** | 0 | 0 | 96 | 15 | 4 | **115** |
-| **Bruno Pećnik** | 27 | 0 | 28 | 0 | 4 | **59** |
-| **Lucija Stipetić** | 4 | 0 | 21 | 0 | 1 | **26** |
-| **Filip Šušak** | 0 | 24 | 6 | 0 | 4 | **34** |
+| **Hana Dolovčak** | 92 | 0 | 0 | 0 | 2 | **94** |
+| **Antonio Mamić** | 16 | 3 | 109 | 0 | 5 | **133** |
+| **Aurora Necko** | 0 | 0 | 90 | 21 | 2 | **113** |
+| **Bruno Pećnik** | 27 | 0 | 28 | 0 | 2 | **57** |
+| **Lucija Stipetić** | 5 | 0 | 71 | 0 | 2 | **78** |
+| **Filip Šušak** | 0 | 54 | 0 | 0 | 2 | **56** |
 
 ---
 
