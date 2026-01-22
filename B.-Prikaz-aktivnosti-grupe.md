@@ -144,7 +144,7 @@ na stavku Contributors.
 
 # Ključni izazovi i rješenja
 
-## 1. OAuth autentifikacija
+##  OAuth autentifikacija
 
 **Izazov:** Implementacija OAuth 2.0 autentifikacije pokazala se kompleksnijom od očekivanog - problemi s redirect URI-jima i upravljanjem tokenima između frontenda i backenda.
 
@@ -154,7 +154,7 @@ Naučena lekcija: uvijek prvo napraviti proof-of-concept za autentifikaciju prij
 
 
 
-## 2. Sinkronizacija frontenda i backenda
+##  Sinkronizacija frontenda i backenda
 
 **Izazov:** Paralelni razvoj frontenda (React) i backenda (Flask) dovodio je do situacija gdje frontend tim čeka API endpointe ili se API mijenja nakon što je frontend već implementiran.
 
@@ -163,7 +163,7 @@ Naučena lekcija: uvijek prvo napraviti proof-of-concept za autentifikaciju prij
 Tim je naučio važnost definiranja API ugovora (contract-first pristup) na početku sprinta.
 
 
-## 3. Deployment i konfiguracija produkcijskog okruženja
+##  Deployment i konfiguracija produkcijskog okruženja
 
 **Izazov:** Lokalno funkcionalna aplikacija imala je problema na Renderu - razlike u environment varijablama, povezivanje s PostgreSQL bazom i HTTPS konfiguracija.
 
@@ -172,7 +172,7 @@ Tim je naučio važnost definiranja API ugovora (contract-first pristup) na poč
 Lekcija: testirati deployment što ranije u projektu, ne čekati zadnji tjedan.
 
 
-## 4. Koordinacija tima i podjela zadataka
+##  Koordinacija tima i podjela zadataka
 
 **Izazov:** S obzirom na to da su članovi tima imali različite rasporede i obveze, ponekad je dolazilo do preklapanja rada na istim datotekama ili čekanja na tuđi dio koda.
 
@@ -182,7 +182,7 @@ Tim je naučio važnost komunikacije i ranog javljanja ako nešto kasni.
 
 
 
-## 5. Testiranje i pisanje dokumentacije za ispitivanje
+##  Testiranje i pisanje dokumentacije za ispitivanje
 
 **Izazov:** Pisanje smislenih testova za aplikaciju koju nismo prije testirali na taj način - nejasnoće oko toga što testirati i kako strukturirati testove.
 
