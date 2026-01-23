@@ -139,10 +139,26 @@ Slika 1: Gantt prikaz plana rada
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<br>
+<img width="1000" alt="Commits over time" src="https://github.com/user-attachments/assets/ea5bd47b-01ae-4a83-b87c-5e54c41656b6" />  
+Slika 2: Prikaz dijagrama commitova 
+
+
+<br>
+<br>
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/172b45dd-1868-46a2-843d-672e8b6bc6c6" />  
+Slika 2: Prikaz dijagrama commitova po članovima
+
+
+<br>
+<br>
+
+
+
+
+
+
 
 # Ključni izazovi i rješenja
 
