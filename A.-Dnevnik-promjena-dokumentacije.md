@@ -23,7 +23,7 @@
 | 1.7 | Ažurirana arhitektura i dizajn sustava - dijagrami | Bruno Pećnik | 21.01.2026. |
 | 1.8 | Dodane upute za puštanje u pogon, zaključak i budući rad | Antonio Mamić, Hana Dolovčak | 22.01.2026. |
 | 1.9 | Ažuriran dnevnik promjena dokumentacije, prikaz aktivnosti grupe |Bruno Pećnik, Hana Dolovčak | 22.01.2026. |
-| 2.0 | Konačna verzija dokumentacije | | 22.01.2026. |
+| 2.0 | Konačna verzija dokumentacije | | 23.01.2026. |
 
 
 
