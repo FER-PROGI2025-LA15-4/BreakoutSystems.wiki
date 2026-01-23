@@ -6,7 +6,7 @@
 * **Prisustvovali:** H. Dolovčak, A. Mamić, A. Necko, B. Pećnik, L. Stipetić, F. Šušak
 * **Teme sastanka:**
   * dogovorene okvirne uloge članova tima
-  * određene tehnologije koje ćemo koristiti (React, Python/Flask, PostgreSQL)
+  * određene tehnologije koje ćemo koristiti (React, Python/Flask, SQLite)
   * podjela zadataka za prvu fazu dokumentacije
 
 ### 2. sastanak
@@ -97,7 +97,7 @@ Slika 1: Gantt prikaz plana rada
 | **BACKEND** | | |
 | Postavljanje Flask projekta | Filip Šušak | 4 |
 | Izrada modela i baze podataka | Antonio Mamić | 3 |
-| Spajanje s bazom podataka (PostgreSQL) | Lucija Stipetić, Filip Šušak | 2, 3 |
+| Spajanje s bazom podataka (SQLite) | Lucija Stipetić, Filip Šušak | 2, 3 |
 | Autentifikacija (OAuth) | Lucija Stipetić, Filip Šušak | 11, 20 |
 | Slanje e-mailova (Gmail) | Lucija Stipetić | 7 |
 | Plaćanje (Stripe) | Lucija Stipetić, Filip Šušak | 8, 10 |
@@ -167,7 +167,7 @@ Tim je naučio važnost definiranja API ugovora (contract-first pristup) na poč
 
 ##  Deployment i konfiguracija produkcijskog okruženja
 
-**Izazov:** Lokalno funkcionalna aplikacija imala je problema na Renderu - razlike u environment varijablama, povezivanje s PostgreSQL bazom i HTTPS konfiguracija.
+**Izazov:** Lokalno funkcionalna aplikacija imala je problema na Azureu - razlike u environment varijablama, povezivanje s bazom podataka i HTTPS konfiguracija.
 
 **Rješenje:** Kreiranje zasebnih konfiguracijskih datoteka za development i production okruženje, korištenje environment varijabli za osjetljive podatke.
      
